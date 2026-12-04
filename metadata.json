@@ -1,0 +1,8 @@
+{
+  "name": "AirSight Pakistan",
+  "description": "Data-Driven Air Quality Monitoring, Analysis & Forecasting for Lahore, Gujranwala, and Faisalabad using Open-Meteo atmospheric and meteorological APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

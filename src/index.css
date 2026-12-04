@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #07101d;
+    color: #e2e8f0;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Leaflet dark surface polish */
+.leaflet-container {
+  background-color: #0b1628;
+  font-family: var(--font-sans);
+}
+
+.leaflet-popup-content-wrapper {
+  background-color: #0e1b30;
+  color: #e2e8f0;
+  border: 1px solid #1e3250;
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(2, 8, 20, 0.55);
+}
+
+.leaflet-popup-tip {
+  background-color: #0e1b30;
+  border: 1px solid #1e3250;
+}
+
+.leaflet-popup-close-button {
+  color: #94a3b8 !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(7, 16, 29, 0.85) !important;
+  color: #94a3b8 !important;
+  font-size: 11px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #38bdf8 !important;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
